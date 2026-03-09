@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Scraper and browser profiles
+chrome_data/
+user_data/
+
+# Local database and exported data
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.xlsm
+business_leads.xlsx
+
+# Build outputs (if any root builds occur)
+dist/
+build/
+out/
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
